@@ -1,0 +1,7 @@
+{
+  "version": "0.6.5",
+  "url": "https://github.com/XamVideo/xam-video-releases/releases/download/v0.6.5/Xam_Video_v0.6.5_Liz.zip",
+  "sha256": "a6c5ffb3ed751c6c409c909d686306efcc5edf9e2b22ff9304b15a6fa662ccf7",
+  "size": 555550014,
+  "notes": "Hỗ trợ tải Liz, tự lấy HLS có chữ ký và AES-128; giữ Việt hoá cảm xúc v0.6.4."
+}
