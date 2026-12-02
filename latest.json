@@ -1,7 +1,7 @@
 {
-  "version": "0.6.5",
-  "url": "https://github.com/XamVideo/xam-video-releases/releases/download/v0.6.5/Xam_Video_v0.6.5_Liz_Fixed.zip",
-  "sha256": "b91ab373a80f12e14c3ebcd86d1ad5461ef356662c59b8a2764f9184278e6e55",
-  "size": 555556764,
-  "notes": "Hỗ trợ tải Liz, HLS có chữ ký và AES-128; Việt hoá cảm xúc; sửa kênh tự động cập nhật GitHub."
+  "version": "0.6.6",
+  "url": "https://github.com/XamVideo/xam-video-releases/releases/download/v0.6.6/Xam_Video_v0.6.6_Tkinter_Fix.zip",
+  "sha256": "171a001e2fb90c33bc26541826e6bbb4c66c35177d5ffbb4811371c8dc56430c",
+  "size": 556197046,
+  "notes": "Sửa lỗi No module named tkinter sau cập nhật; giữ hỗ trợ Liz và Việt hoá cảm xúc."
 }
