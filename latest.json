@@ -1,7 +1,7 @@
 {
-  "version": "0.6.6",
-  "url": "https://github.com/XamVideo/xam-video-releases/releases/download/v0.6.6/Xam_Video_v0.6.6_Tkinter_Fix.zip",
-  "sha256": "171a001e2fb90c33bc26541826e6bbb4c66c35177d5ffbb4811371c8dc56430c",
-  "size": 556197046,
-  "notes": "Sửa lỗi No module named tkinter sau cập nhật; giữ hỗ trợ Liz và Việt hoá cảm xúc."
+  "version": "0.6.7",
+  "url": "https://github.com/XamVideo/xam-video-releases/releases/download/v0.6.7/Xam_Video_v0.6.7_Huangguo_Fix.zip",
+  "sha256": "d8c866415a427ff2de350f07a3706464ffdcdf9c5b7b7e5eb32b9495bff60997",
+  "size": 556201365,
+  "notes": "Sửa lỗi VibraVid mã 1 trên Huangguo; tự tải HLS AES-128 bằng đường dự phòng và tránh lỗi TLS Windows."
 }
